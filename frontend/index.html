@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internship Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Internship Board</h1>
+        <p>Apply for an internship</p>
+
+        <div id="status">Loading internships...</div>
+
+        <div id="internships"></div>
+
+        <h2>Application Form</h2>
+
+        <form id="applicationForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Your Name"
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Your Email"
+            >
+
+            <input
+                type="text"
+                id="phone"
+                placeholder="10-digit Phone Number"
+            >
+
+            <select id="internship">
+                <option value="">Select Internship</option>
+            </select>
+
+            <button type="submit">Submit Application</button>
+
+        </form>
+
+        <p id="message"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
